@@ -10,3 +10,14 @@
 @media(max-width:800px){.about-grid{grid-template-columns:1fr;gap:30px}.about-portrait{min-height:0;max-width:480px}.about-portrait img{height:470px}.tool-note{grid-template-columns:1fr}}
 @media(max-width:650px){.about-portrait img{height:390px}.personal-strip{margin-top:55px}.personal-strip img{width:68px;height:68px}.reveal{transform:translateY(24px);filter:none}.hero h1{animation-duration:.85s}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none;filter:none}.marquee div{animation:none}}
+
+.marquee-star {
+  color: #171717;
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.1em;
+  display: inline-block;
+  vertical-align: middle;
+  filter: none;
+}
